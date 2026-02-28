@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven (якщо використовуєте)
+target/
+
+# Зкомпільовані класи та архіви
+*.class
+*.war
+*.ear
+*.jar
+
+# Логи
+*.log
